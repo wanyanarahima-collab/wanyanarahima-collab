@@ -1,16 +1,23 @@
-## Hi there 👋
+# Rahima Ali
 
-<!--
-**wanyanarahima-collab/wanyanarahima-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer services for small businesses in the UAE.
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Google Business Profile setup and updates
+- One-page websites with WhatsApp contact
+- Data entry in Excel
+- Admin and typing support
+- Product listing
+- Social media posts
+- Logo and flyer design
+
+## Training
+
+Training in HTML, Python, Java, SQL, and AWS.
+
+## Links
+
+- Website: https://rahima-ali.web.app
+- LinkedIn: https://www.linkedin.com/in/rahima-wanyana-b3296138b/
+- Email: wanyanarahima@gmail.com
